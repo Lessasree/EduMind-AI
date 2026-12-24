@@ -1,0 +1,6 @@
+{
+  "name": "Study AI",
+  "description": "AI-powered learning platform for students to upload PDF and DOCX study materials, generate notes, quizzes, and flashcards, track progress, identify weak topics, and build personalized study plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
